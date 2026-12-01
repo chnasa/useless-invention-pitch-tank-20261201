@@ -14,11 +14,10 @@ as drafted, and nothing else.
 
 ## The pitch
 
-> The StepOff shower head cuts the water when your foot touches the mat, so every shower is 0.4 seconds. It saves 100% of your water. We are raising $150,000. Our only customer showered exactly once.
+> The StepOff shower head cuts the water when your foot touches the mat, so every shower is 0.4 seconds. The soap never gets wet. We are raising $150,000. Our only customer showered exactly once.
 
-A shower head that ends every shower the moment you step in: it saves all
-your water by making showering impossible, and its only customer has used it
-exactly once.
+A shower head that ends every shower the moment you step in: the soap never
+even gets wet, and its only customer has used it exactly once.
 
 ## Run it
 
@@ -27,7 +26,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-Node 22.18+ (the grader runs Node 22.23.4). The entry text is 197 characters
+Node 22.18+ (the grader runs Node 22.23.4). The entry text is 193 characters
 (gate: 1–200, UTF-8, one line).
 
 ---
