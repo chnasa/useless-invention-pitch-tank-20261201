@@ -14,9 +14,9 @@ as drafted, and nothing else.
 
 ## The pitch
 
-> The StepOff shower head cuts the water when your foot touches the mat, so every shower is 0.4 seconds. We are raising $150,000. Our only customer showered exactly once.
+> The StepOff shower head cuts the water when your foot touches the mat, so every shower is 0.4 seconds. We are raising $150,000. Our only customer showered exactly once. He is also our only investor.
 
-A shower head that ends every shower the moment you step in, and its only customer has used it exactly once.
+A shower head that ends every shower the moment you step in, and its only customer has used it exactly once — and funded the raise.
 
 ## Run it
 
@@ -25,8 +25,10 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-Node 22.18+ (the grader runs Node 22.23.4). The entry text is 168 characters
-(gate: 1–200, UTF-8, one line).
+Node 22.18+ (the grader runs Node 22.23.4). The entry text is 198 characters
+(gate: 1–200, UTF-8, one line). R3 rework (1 Des 2026): ending sharpened —
+"He is also our only investor." — one failure mechanism kept; verified 2×
+byte-identical, SHA256 ac6001e8…
 
 ---
 
